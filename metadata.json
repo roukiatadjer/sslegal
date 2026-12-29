@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix S\u0026S Legal Conseil",
+  "description": "Cabinet d\u0027avocats et de conseil juridique opérant à Alger et au Canada : construction, assurances, affaires, travail, cybersécurité, propriété intellectuelle et marchés publics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
